@@ -1,6 +1,6 @@
 # Description
 
-A demo showing how to maintain persistency on Power Platform by installing an automation factory that creates, executes and deletes arbitrary commands.
+Maintain persistency on Power Platform by installing an automation factory that creates, executes and deletes arbitrary commands.
 
 This capability was first presented at [DEFCON30](https://forum.defcon.org/node/242003):
 

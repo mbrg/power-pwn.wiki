@@ -12,17 +12,18 @@ Inspired by a 2020 APT-related incident ([Microsoft DART report](https://www.mic
 # Usage
 
 ```python
-from powerpwn.cli import FlowFactory, EXAMPLE
+from powerpwn.powerdoor.backdoor_flow import BackdoorFlow
+from powerpwn.powerdoor.samples.forward_email_backdoor_flow import SAMPLE_FLOW
 POST_URL = ""
-factory = FlowFactory(post_url=POST_URL)
+factory = BackdoorFlow(post_url=POST_URL)
 
 flow = factory.create_flow(
-    environment_id=EXAMPLE["environment"], 
-    flow_display_name=EXAMPLE["flowDisplayName"], 
-    flow_definition=EXAMPLE["flowDefinition"], 
-    flow_state=EXAMPLE["flowState"], 
+    environment_id=SAMPLE_FLOW["environment"], 
+    flow_display_name=SAMPLE_FLOW["flowDisplayName"], 
+    flow_definition=SAMPLE_FLOW["flowDefinition"], 
+    flow_state=SAMPLE_FLOW["flowState"], 
     connection_references=EXAMPLE["connectionReferences"]
 )
 
-factory.delete_flow(environment_id=EXAMPLE["environment"], flow_id=flow["name"])
+factory.delete_flow(environment_id=SAMPLE_FLOW["environment"], flow_id=flow["name"])
 ```

@@ -12,7 +12,7 @@ Inspired by a 2020 APT-related incident ([Microsoft DART report](https://www.mic
 # Usage
 
 ```python
-from powerful.cli import FlowFactory, EXAMPLE
+from powerpwn.cli import FlowFactory, EXAMPLE
 POST_URL = ""
 factory = FlowFactory(post_url=POST_URL)
 

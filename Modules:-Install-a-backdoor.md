@@ -15,7 +15,7 @@ For more info about the incident:
 
 # Usage
 
-## `powerpwn` cli
+## powerpwn CLI
 
 * Run `powerpwn --help` to get all available commands.
 * To create flow run `powerpwn create-flow -e {environment-id} -webhook-url {url to installed factory} -i {full path to input}`

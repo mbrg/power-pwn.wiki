@@ -15,6 +15,16 @@ For more info about the incident:
 
 # Usage
 
+## `powerpwn` cli
+
+* Run `powerpwn --help` to get all available commands.
+* To create flow run `powerpwn create-flow -e {environment-id} -webhook-url {url to installed factory} -i {full path to input}`
+	* You can find an example to input file in samples/sample_backdoor_flow_cli_input.json
+* To delete flow run `powerpwn delete-flow -e {environment-id} -webhook-url {url to installed factory} -f {flow-id}`
+* To get all connections run `powerpwn get-connections -e {environment-id} -webhook-url {url to installed factory} -o {output file}`
+
+## Python library
+
 ```python
 from powerpwn.powerdoor.backdoor_flow import BackdoorFlow
 from powerpwn.powerdoor.samples.forward_email_backdoor_flow import SAMPLE_FLOW
@@ -31,10 +41,3 @@ flow = factory.create_flow(
 
 factory.delete_flow(environment_id=SAMPLE_FLOW["environment"], flow_id=flow["name"])
 ```
-
-**From powerpwn cli**
-* Run `powerpwn --help` to get all available commands.
-* To create flow run `powerpwn create-flow -e {environment-id} -webhook-url {url to installed factory} -i {full path to input}`
-	* You can find an example to input file in samples/sample_backdoor_flow_cli_input.json
-* To delete flow run `powerpwn delete-flow -e {environment-id} -webhook-url {url to installed factory} -f {flow-id}`
-* To get all connections run `powerpwn get-connections -e {environment-id} -webhook-url {url to installed factory} -o {output file}`

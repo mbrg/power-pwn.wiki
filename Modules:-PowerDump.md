@@ -1,4 +1,4 @@
-# PowerDump
+## Description
 
 powerdump is a tool for exploring information in Microsoft PowerPlatform from a Red Team perspective. In short, this is what it does:
 * Generates access tokens to fetch available resources in Microsoft PowerApps.
@@ -8,7 +8,7 @@ powerdump is a tool for exploring information in Microsoft PowerPlatform from a 
 
 powerpwn uses `browsepy` Python library and is only compatible with Python 3.6-3.8 (development is done with Python 3.8). 
 
-### Installation
+## Installation
 **Using a version from GitHub**
 
 Clone the repository and run:
@@ -32,7 +32,7 @@ To activate the virtual environment (.venv) run:
 
 ```
 
-### Using powerpwn
+## Using powerpwn
 **Explore using cli**
 * Run `powerpwn dump --tenant {tenantId} --cache-path {path}` to collect data from tenantId and store it in path. The default cache-path is `.cache` .
 * For more options run `powerpwn dump --help`

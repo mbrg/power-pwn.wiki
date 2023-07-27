@@ -10,7 +10,7 @@ Inspired by a 2020 APT-related incident reported by Microsoft DART:
 > Threat actors create rules in the company's IT environment to automate data exfiltration to a third-party cloud storage solution.
 
 For more info about the incident:
-* ([Microsoft DART report](https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2020/03/then-there-were-six.pdf) 
+* [Microsoft DART report](https://github.com/mbrg/power-pwn/blob/main/wiki/then-there-were-six.pdf) 
 * [Analysis focused on Power Automate](https://www.zenity.io/hackers-abuse-low-code-platforms-and-turn-them-against-their-owners/)
 
 # Usage

@@ -1,5 +1,3 @@
-# Power Pwn
-
 [![Black Hat Arsenal](https://img.shields.io/badge/Black%20Hat%20Arsenal-USA%202023-blue)](https://www.toolswatch.org)
 [![DEFCON30](https://img.shields.io/badge/DEFCON-30-8A2BE2)](https://forum.defcon.org/node/241932)
 
@@ -11,4 +9,4 @@ Power Pwn is an offensive security toolset for Microsoft Power Platform.
 
 Install with `pip install powerpwn`.
 
-![powerpwn](wiki/powerpwn_asci_black.png)
+![powerpwn](https://github.com/mbrg/power-pwn/blob/main/wiki/powerpwn_asci_black.png)

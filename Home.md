@@ -8,4 +8,4 @@ Power Pwn is an offensive security toolset for Microsoft Power Platform.
 
 Install with `pip install powerpwn`.
 
-![powerpwn](wiki/powerpwn_asci_black.png)
+![powerpwn](https://github.com/mbrg/power-pwn/blob/main/wiki/powerpwn_asci_black.png)

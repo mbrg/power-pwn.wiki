@@ -16,7 +16,8 @@ For more info about the incident:
 # Usage
 
 ## powerpwn cli
-* Install the backdoor flow factory by running
+* Install the backdoor flow factory by running:
+  
   `powerpwn backdoor -e {environment-id} install-factory -c {flow management connector connection id} -t {tenant}`
 * Run `powerpwn --help` to get all available commands.
 * To create flow run `powerpwn backdoor -e {environment-id} create-flow -webhook-url {url to installed factory} -i {full path to input}`

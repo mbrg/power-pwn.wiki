@@ -16,12 +16,12 @@ For more info about the incident:
 # Usage
 
 ## powerpwn cli
-
+* Install the backdoor flow factory by running `powerpwn backdoor -e {environment-id} install-factory -c {flow management connector connection id} -t {tenant}`
 * Run `powerpwn --help` to get all available commands.
-* To create flow run `powerpwn create-flow -e {environment-id} -webhook-url {url to installed factory} -i {full path to input}`
+* To create flow run `powerpwn backdoor -e {environment-id} create-flow -webhook-url {url to installed factory} -i {full path to input}`
 	* You can find an example to input file in samples/sample_backdoor_flow_cli_input.json
-* To delete flow run `powerpwn delete-flow -e {environment-id} -webhook-url {url to installed factory} -f {flow-id}`
-* To get all connections run `powerpwn get-connections -e {environment-id} -webhook-url {url to installed factory} -o {output file}`
+* To delete flow run `powerpwn -e {environment-id} backdoor delete-flow -webhook-url {url to installed factory} -f {flow-id}`
+* To get all connections run `powerpwn backdoor -e {environment-id} get-connections -webhook-url {url to installed factory} -o {output file}`
 
 ## Python library
 

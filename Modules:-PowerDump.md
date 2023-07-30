@@ -2,9 +2,9 @@
 
 powerdump is a tool for exploring information in Microsoft PowerPlatform from a Red Team perspective. In short, this is what it does:
 * Generates access tokens to fetch available resources in Microsoft PowerApps.
-* Use HTTP calls in Python to dump all available information in the Micsrofot PowerPlatform to local directory.
+* Uses HTTP calls in Python to dump all available information in the Micsrofot PowerPlatform to local directory.
 * Generates access tokens to perform advanced actions on discovered resources.
-* Provide a basic GUI to present collected resources and data.
+* Provides a basic GUI to present collected resources and data.
 
 powerpwn uses `browsepy` Python library and is only compatible with Python 3.6-3.8 (development is done with Python 3.8). 
 

@@ -45,7 +45,7 @@ To activate the virtual environment (.venv) run:
 * Run `powerpwn dump --tenant {tenantId} --cache-path {path}` to collect data from _tenantId_ and store it in _path_. The default cache-path is `.cache` .
 * For more options run `powerpwn dump --help`
 * On first execution, a device flow will initiate for acqruring an access token to the designated tenant.
-* Collection may take a while, depending on the tenant size. Once collection is done, you can find the collected resources and data under the `path` directory.
+* Collection may take a while, depending on the tenant size. Once collection is done, you can find the collected resources and data under the _path_ directory.
 * Access tokens to powerapps and apihub are cached in tokens.json file.
 
 ### Via powerpwn gui

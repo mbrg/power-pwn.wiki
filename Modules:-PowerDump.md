@@ -30,21 +30,19 @@ Clone the repository and setup a virtual environment in your IDE. Install python
 
 ```
 python init_repo.py
-
 ```
 To activate the virtual environment (.venv) run:
 ```
 .\.venv\Scripts\activate (Windows)
 
 ./.venv/bin/activate (Linux)
-
 ```
 
 ## Using the PowerDump module
 
 ### Via powerpwn cli
 
-* Run `powerpwn dump --tenant {tenantId} --cache-path {path}` to collect data from tenantId and store it in path. The default cache-path is `.cache` .
+* Run `powerpwn dump --tenant {tenantId} --cache-path {path}` to collect data from _tenantId_ and store it in _path_. The default cache-path is `.cache` .
 * For more options run `powerpwn dump --help`
 * On first execution, a device flow will initiate for acqruring an access token to the designated tenant.
 * Collection may take a while, depending on the tenant size. Once collection is done, you can find the collected resources and data under the `path` directory.
@@ -52,7 +50,7 @@ To activate the virtual environment (.venv) run:
 
 ### Via powerpwn gui
 
-* Run `powerpwn gui --cache-path {path}`, with the cache-path used for the `dump` command. The default cache-path remains `.cache` .
+* Run `powerpwn gui --cache-path {path}`, with the _path_ used for the `dump` command. The default cache-path remains `.cache` .
 * At [http://127.0.0.1:5000/](http://127.0.0.1:5000/) you can find an application with all the collected resources.
 * For connections, Playground will generate the connections swagger, that allow you to run these connections and perform actions on the platform. To authenticate, use the generated apihub access token generated in the previous step.
 * At [http://127.0.0.1:8080/](http://127.0.0.1:8080/) you can find a simple file browser with the dump of all resources and data.

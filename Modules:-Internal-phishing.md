@@ -29,6 +29,6 @@ app_installer.share_app_with_org(app_id = "", environment_id = "", tenant_id = "
 
 ```
 
-caveats:
 
+caveats:
 * Applications with related resources are still not supported

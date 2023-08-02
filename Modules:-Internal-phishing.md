@@ -28,7 +28,6 @@ app_installer.install_app(path_to_zip_file = "", app_display_name = "", env_id =
 app_installer.share_app_with_org(app_id = "", environment_id = "", tenant_id = "")
 
 ```
-
-
-caveats:
-* Applications with related resources are still not supported
+<br><br>
+Caveat:<br>
+Applications with related resources are still not supported

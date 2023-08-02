@@ -24,7 +24,7 @@ Note:
 ```python
 from powerpwn.powerphishing.app_installer import AppInstaller
 
-app_installer = AppInstaller(token = "")
+app_installer = AppInstaller(token = "") # access token to powerapps
 app_installer.install_app(path_to_zip_file = "", app_display_name = "", env_id = "")
 app_installer.share_app_with_org(app_id = "", environment_id = "", tenant_id = "")
 

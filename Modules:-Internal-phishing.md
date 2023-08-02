@@ -8,8 +8,6 @@ This capability was first presented at a DEFCON30 talk titled [Low Code High Ris
 
 # Usage
 
-Note: supports applications without data sources.
-
 ## powerpwn cli
 * Install application by running
 

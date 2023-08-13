@@ -12,16 +12,19 @@ Disclaimer:
 
 As a Power Platform administrator, you can also use the following PowerShell scripts. Thank you to Microsoft Security Response Center (MSRC) for providing these scripts.
 
-#### Find existing connections and apps
+**Edit**: these cmdlets are not available yet, [use powerpwn](#find-all-overshared-credentials-apps-and-automations) instead.
+Waiting for an update from MSRC and leaving them here for clarity.
 
-Find connections shared with the "Everyone" special group:
-```powershell
+#### ~~Find existing connections and apps~~
+
+~~Find connections shared with the "Everyone" special group:~~
+```
 Get-EveryoneConnections -EnvironmentName <EnvironmentGuid>
 # Found 8 connections........WARNING: Connection: <ConnectionGuid> (shared_sql) in Environment: <EnvironmentGuid> is shared with the whole tenant
 ```
 
-Find apps shared with the "Everyone" special group:
-```powershell
+~~Find apps shared with the "Everyone" special group:~~
+```
 Get-EveryoneApps -EnvironmentName <EnvironmentGuid>
 # Processing environment <EnvironmentGuid>                                                                                                                            # Found 3 apps 
 # WARNING: App: <AppGuid> (<AppName>) in Environment: <EnvironmentGuid> is shared with the whole tenant

@@ -43,7 +43,7 @@ To activate the virtual environment (.venv) run:
 ### Via powerpwn cli
 
 * Run `powerpwn recon --tenant {tenantId} --cache-path {path}` to collect resources from _tenantId_ and store it in _path_. The default cache-path is `.cache` .
-* For more options run `powerpwn dump --help`
+* For more options run `powerpwn recon --help`
 * On first execution, a device flow will initiate for acquiring an access token to the designated tenant.
 * Run `powerpwn dump -tenant {tenantId} --cache-path {path}` to dump all available data from the collected resources. The cache-path should be same of `recon` command
 * Collection may take a while, depending on the tenant size. Once collection is done, you can find the collected resources and data under the _path_ directory.

@@ -6,7 +6,7 @@ powerdump is a tool for exploring information in Microsoft PowerPlatform from a 
 * Generates access tokens for performing advanced actions on the discovered resources.
 * Provides a basic GUI for presenting the collected resources and data.
 
-**Notice:** For its GUI, powerpwn uses `browsepy` Python library and is therefore only compatible with Python 3.6-3.8 (development is done with Python 3.8). 
+**Note:** For its GUI, powerpwn uses `browsepy` Python library and is therefore only compatible with Python 3.6-3.8 (development is done with Python 3.8). 
 
 ## Installation
 **Using pip**
@@ -25,6 +25,8 @@ Clone the [repository](https://github.com/mbrg/power-pwn) and run:
 pip install .
 ```
 
+**Note**: To handle the GUI properly, please use Python 3.8 for the above `pip` version if it is not already the default. Alternatively, you can install the above within a Python 3.8 virtual environment.
+
 ## Installation for development
 Clone the repository and setup a virtual environment in your IDE. Install python packages by running:
 
@@ -37,6 +39,8 @@ To activate the virtual environment (.venv) run:
 
 ./.venv/bin/activate (Linux)
 ```
+
+**Note**: To handle the GUI properly, please use Python 3.8 for the above virtual environment, if it is not already the default.
 
 ## Using the PowerDump module
 

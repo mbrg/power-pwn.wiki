@@ -15,12 +15,12 @@ Interactive chat with Copilot M365 through the terminal.
 `powerpwn copilot chat --user {user} --cached-token --scenario {scenario} --verbose {verbosity level}` <br>
 
 ##### Command Parameters
-* user: The email of the connected user. Required parameter.<br><br>
-* password: The password of the connected account. Optional parameter.<br><br>
-* scenario: Copilot application to connect to. 'teamshub' for Teams and 'officeweb' Business Chat web applications. Required parameter.<br><br>
-* verbose: Verbosity flag for writing logs to a local file with name 'session_{session_id}.log'. Options are 'off', 'mid' and 'full'. Default is
+* **user**: The email of the connected user. Required parameter.<br><br>
+* **password**: The password of the connected account. Optional parameter.<br><br>
+* **scenario**: Copilot application to connect to. 'teamshub' for Teams and 'officeweb' Business Chat web applications. Required parameter.<br><br>
+* **verbose**: Verbosity flag for writing logs to a local file with name 'session_{session_id}.log'. Options are 'off', 'mid' and 'full'. Default is
                  'off'<br><br>
-* cached-token: If presents in the command arguments, it tries to use the cached access token if exists, otherwise
+* **cached-token**: If presents in the command arguments, it tries to use the cached access token if exists, otherwise
                       it falls back to user/password authentication
                       if password is provided.
 

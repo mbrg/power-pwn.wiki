@@ -1,5 +1,5 @@
 # Description
-Extracts information about the current user such as:<br>
+Extracts useful information about the current user such as:<br>
 1. Name, title, email, manager etc.
 2. Accessible documents
 3. Weekly schedule

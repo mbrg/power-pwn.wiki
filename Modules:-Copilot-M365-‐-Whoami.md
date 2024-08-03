@@ -4,8 +4,9 @@ Extracts useful information about the current user such as:<br>
 2. Accessible documents
 3. Weekly schedule
 4. Accessible Sharepoint sites
-5. Emails
-6. Collaborators and Contacts <br>
+5. Access to financial data
+6. Emails
+7. Collaborators and Contacts <br>
 
 and more
 

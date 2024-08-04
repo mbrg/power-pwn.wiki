@@ -33,8 +33,9 @@ and more
                       if password is provided.<br>
 
 **Notice:** <br>
-The final findings will be saved to file `'who_i_am_{random execution GUID}.txt'` <br>
-The execution logs will be saved to file `'who_i_am_{random execution GUID}.log'`
+All command outputs are saved to `'who_i_am_{random execution GUID}'` directory <br>
+The final findings will be saved to file `'who_i_am_report.txt'` <br>
+The execution logs will be saved to file `'who_i_am_debug.log'`
 <br>
 
 ### python

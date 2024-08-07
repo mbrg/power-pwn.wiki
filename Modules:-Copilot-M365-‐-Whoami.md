@@ -18,7 +18,7 @@ and more
 
 > The access token is cached in `tokens.json` local cache file if acquired successfully.<br>
 
-* Run the `copilot spear-phihing` command with following arguments to use the cached access token:<br>
+* Run the `whoami` command with following arguments to use the cached access token:<br>
 `powerpwn copilot whoami --user {user} --cached-token --scenario {scenario} --verbose {verbosity level}` <br>
 
 

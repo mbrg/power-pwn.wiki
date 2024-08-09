@@ -2,6 +2,11 @@
 Automated spearphishing with Copilot M365.<br>
 Discovers the targets / victims, for each victim, it explores latest interactions with the compromised account or user, and crafts highly personalized emails to send to the targeted individuals or groups.
 
+[![IMAGE ALT TEXT](https://img.youtube.com/vi/8qo42iI53bk/0.jpg)](http://www.youtube.com/watch?v=8qo42iI53bk&list=PLM_RIPYi59BN6BeHyJQ_9fJ4WVsaKPMfv "Living off Microsoft Copilot at BHUSA24: Automated spear phishing with powerpwn abusing Copilot
+")
+
+
+
 ### Usage
 #### powerpwn cli
 * Run the following command to start automated spearphishing with Copilot:<br>

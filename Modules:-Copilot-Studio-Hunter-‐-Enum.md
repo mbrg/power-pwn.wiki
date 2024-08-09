@@ -11,4 +11,4 @@ Utilizes open-source intelligence to compile lists of environment and tenant IDs
 * **timeout**: The timeout for the enumeration process to have (in seconds)
 
 #### Notes
-1. Requires _amass_ to be installed and to exist within the path as a prerequisite.
+1. Requires [amass](https://github.com/owasp-amass/amass) to be installed and to exist within the path as a prerequisite.

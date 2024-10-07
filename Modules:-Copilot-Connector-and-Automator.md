@@ -7,6 +7,13 @@ This module implements multiple capabilities than can be easily extended to impl
 ## Copilot connector
 Implementation of Copilot M365 undocumented APIs and WebSocket.<br>
 This module is responsible for the actual communication with Copilot.<br>It handles the authentication using Puppeteer library, sends and receives messages through the WebSocket.
+
+### Additional Installation Notes
+1. Note that Puppeteer might need to be installed locally via the local Puppeteer project directory: 
+    - Locate the internal Puppeteer directory (under the _puppeteer_get_substrate_bearer_ directory)
+    - Run `npm install`
+2. For Windows machines running this module, it's recommended to have a Chrome installation in the default location (C:\Program Files\Google\Chrome\Application\chrome.exe).
+
 ### Usage
 #### Python library
 The following code snippet shows how to initialize a connection to Copilot, send "Hello World" prompt and print the Copilot response:

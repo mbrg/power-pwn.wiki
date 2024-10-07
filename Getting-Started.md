@@ -8,6 +8,6 @@
 Power Pwn is an offensive security toolset for Microsoft 365 Power Platform.
 
 1. Install with `pip install powerpwn`.
-2. For a getting started with scanning your tenant, please check the [powerdump](https://github.com/mbrg/power-pwn/wiki/Modules:-PowerDump) module here.
+2. For quickly getting started with scanning your tenant, please check the [powerdump](https://github.com/mbrg/power-pwn/wiki/Modules:-PowerDump) module here.
 
 ![powerpwn](https://github.com/mbrg/power-pwn/blob/main/wiki/powerpwn_asci_black.png)

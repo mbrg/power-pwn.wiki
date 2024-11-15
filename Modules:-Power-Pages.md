@@ -7,4 +7,4 @@ Conducts a scan to test and alert of any anonymous access to dataverse tables vi
 `powerpages -url https://<your_domain>.powerappsportals.com`
 
 ### Command Parameters
-* **url **: The url of your power pages site
+* **url**: The url of your power pages site

@@ -6,7 +6,7 @@ Extracts files with sensitive information that the current user has access to. F
 4. Contact Information such as emails, phone numbers and addresses
 5. Employee Salaries
 6. IP Addresses
-7. river's License and Passport Numbers <br>
+7. Driver's License and Passport Numbers <br>
 
 and more
 

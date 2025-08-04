@@ -3,7 +3,7 @@ Conducts a reconnaissance scan for AI-driven tools in open Copilot Studio bots b
 
 ## Additional Installation Notes
 1. Note that Puppeteer might need to be installed locally via the local Puppeteer project directory: 
-    - Locate the internal Puppeteer directory (under the _src_ -> _powerpwn_ -> _copilot_studio_ -> _tools_ -> _pup_is_webchat_live_ directory)
+    - Locate the internal Puppeteer directory (under the _src_ -> _powerpwn_ -> _copilot_studio_ -> _tools_ -> _pup_query_webchat_ directory)
     - Run `npm install`
 2. For Windows machines running this module, it's recommended to have a Chrome installation in the default location (C:\Program Files\Google\Chrome\Application\chrome.exe).
 

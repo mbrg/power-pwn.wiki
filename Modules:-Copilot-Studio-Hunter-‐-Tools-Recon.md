@@ -1,20 +1,67 @@
-# Description
-Conducts a reconnaissance scan for AI-driven tools in open Copilot Studio bots based on interaction with the exposed agents domains and using an automation which utilizes different Copilot Studio mechanics and Puppeteer.
+# Copilot Studio Hunter - Tools Recon
 
-## Additional Installation Notes
-1. Note that Puppeteer might need to be installed locally via the local Puppeteer project directory: 
-    - Locate the internal Puppeteer directory (under the _src_ -> _powerpwn_ -> _copilot_studio_ -> _tools_ -> _pup_query_webchat_ directory)
-    - Run `npm install`
-2. For Windows machines running this module, it's recommended to have a Chrome installation in the default location (C:\Program Files\Google\Chrome\Application\chrome.exe).
+## Description
+
+Conducts reconnaissance scanning to discover AI-driven tools and integrations exposed by open Copilot Studio bots. This module interacts with accessible bot endpoints using Puppeteer to enumerate connected tools, actions, and capabilities.
+
+---
+
+## Prerequisites
+
+This module requires **Puppeteer** (Node.js) to be installed:
+
+| Tool | Purpose | Installation |
+|------|---------|--------------|
+| **Puppeteer** | Browser automation | [Puppeteer GitHub](https://github.com/puppeteer/puppeteer) |
+
+### Puppeteer Setup
+
+Puppeteer may need to be installed locally via the internal project directory:
+
+```bash
+cd src/powerpwn/copilot_studio/tools/pup_query_webchat
+npm install
+```
+
+> **Windows Users:** Chrome should be installed in the default location (`C:\Program Files\Google\Chrome\Application\chrome.exe`).
+
+---
 
 ## Usage
-### powerpwn cli
-* Run the following command to perform a tools recon for any accessible Copilot Studio demo websites based on a single domain:<br>
-`copilot-studio-hunter tools-recon -u {url}`
 
-* Run the following command to perform a tools recon for any accessible Copilot Studio demo websites based on a list of domains:<br>
-`copilot-studio-hunter tools-recon -i {file_of_domains}`
+### Scan a Single Bot URL
 
-### Command Parameters
-* **url**: The URL to query for tools
-* **input_file**: The path to an input file with a list of URLs to query for tools
+```bash
+powerpwn copilot-studio-hunter tools-recon -u https://example.com/bot
+```
+
+### Scan Multiple Bot URLs from File
+
+```bash
+powerpwn copilot-studio-hunter tools-recon -i bot_urls.txt
+```
+
+---
+
+## Parameters
+
+| Parameter | Description |
+|-----------|-------------|
+| `-u`, `--url` | Single bot URL to query for tools |
+| `-i`, `--input-file` | Path to a file containing bot URLs (one per line) |
+
+> **Note:** One of `-u` or `-i` is required (mutually exclusive).
+
+---
+
+## Output
+
+Results are saved to:
+
+```
+final_results/chat_exists_output_tools.xlsx
+```
+
+The Excel file contains discovered tools and integrations for each scanned bot.
+
+> **Tip:** Use bot URLs discovered by the `deep-scan` module as input for tools reconnaissance.

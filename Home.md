@@ -30,19 +30,6 @@ Whether you're conducting a penetration test, red team engagement, or security a
 
 ---
 
-## 🏆 Featured At
-
-Power Pwn has been presented at leading security conferences:
-
-- **Black Hat Europe 2025**
-- **Black Hat USA 2024**
-- **Black Hat USA 2023**
-- **SecTor 2024**
-- **SecTor 2023**
-- **DEF CON 30**
-
----
-
 ## 📖 Getting Started
 
 New to Power Pwn? Head to the [Getting Started](https://github.com/mbrg/power-pwn/wiki/Getting-Started) guide to set up your environment and run your first scan.

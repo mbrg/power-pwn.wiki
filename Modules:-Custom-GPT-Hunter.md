@@ -14,6 +14,7 @@ Discovers and catalogs Custom GPTs on ChatGPT. This module uses Puppeteer to sea
 |------|---------|--------------|
 | **Node.js & npm** | Runtime for Puppeteer | [Node.js](https://nodejs.org/) |
 | **Puppeteer** | Browser automation | [Puppeteer GitHub](https://github.com/puppeteer/puppeteer) |
+| **Puppeteer Extra Stealth** | Browser automation | [Puppeteer Extra Stealth](https://github.com/berstend/puppeteer-extra) |
 | **ChatGPT Account** | Required for GPT store access | [ChatGPT](https://chat.openai.com/) |
 
 ### Setup

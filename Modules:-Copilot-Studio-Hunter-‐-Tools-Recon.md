@@ -50,7 +50,7 @@ powerpwn copilot-studio-hunter tools-recon -i bot_urls.txt
 | `-u`, `--url` | Single bot URL to query for tools |
 | `-i`, `--input-file` | Path to a file containing bot URLs (one per line) |
 
-> **Note:** One of `-u` or `-i` is required (mutually exclusive).
+> **Note:** Either `-u` or `-i` is required.
 
 ---
 
